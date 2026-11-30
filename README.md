@@ -1,2 +1,5 @@
 # TM-Lerntool
-Projektarbeiten für Programmieren
+Projektarbeit für Programmieren 
+
+Lerntool für die Technische-Mechanik
+
